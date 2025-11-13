@@ -14,7 +14,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>NGP Women Safety Dashboard</h1>
+      <h1>Women Safety Dashboard</h1>
       <p className="subtitle">Upload your Excel (.xlsx/.xls/.csv) data to generate charts by age group, gender, incident type, and reason.</p>
 
       <section className="section">
