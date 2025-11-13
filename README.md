@@ -1,3 +1,35 @@
+# NGP Women Safety Dashboard
+
+Upload an Excel/CSV file of cases and instantly see charts by age group, gender, incident type, and reason.
+
+## How to use
+
+1. Start the app:
+
+	- Development: `npm start`
+	- Build for deploy: `npm run build`
+
+2. In the app:
+	- Click "Upload Data" and select your `.xlsx`, `.xls`, or `.csv` file.
+	- Map your spreadsheet columns to the fields: Age, Gender, Incident Type, Reason.
+	- The dashboard renders pies and bars from your data.
+
+## File format
+
+- First row must contain headers.
+- Recommended headers (case-insensitive; partial matches like "Age Group" also work):
+  - Age or Age Group (number or labeled group)
+  - Gender
+  - Type or Incident
+  - Reason
+
+### Age handling
+
+- If you provide numeric age, the app bins into: <18, 18–24, 25–34, 35–44, 45–54, 55+.
+- If you already have groups (e.g., "18-24"), choose that column for Age.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
